@@ -24,6 +24,7 @@ Customer-Churn-Prediction/
 ├── app.py                  # Prediction application
 ├── model.pkl               # Trained ML model
 ├── scaler.pkl              # Saved scaler
+├── requirements.txt        # Dependencies
 ├── dataset.csv             # Dataset
 └── README.md
 ```
