@@ -2,6 +2,12 @@
 
 A Machine Learning project that predicts whether a customer is likely to churn based on customer demographics, account information, and service usage patterns. The goal is to help businesses identify at-risk customers and improve customer retention strategies.
 
+## 🌐 Live Demo
+👉 https://customer-churn-prediction-vvtwfdjkqzud8xnpvmbb7u.streamlit.app/
+
+<img width="478" height="504" alt="Image" src="https://github.com/user-attachments/assets/7d156a83-c681-43c3-8cdc-efcc5f095087" />
+
+
 ## 📌 Project Overview
 
 Customer churn is one of the most important challenges for subscription-based businesses. This project uses historical customer data to train a classification model that predicts customer churn.
