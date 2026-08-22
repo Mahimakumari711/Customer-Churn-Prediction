@@ -2,6 +2,9 @@
 
 A Machine Learning project that predicts whether a customer is likely to churn based on customer demographics, account information, and service usage patterns. The goal is to help businesses identify at-risk customers and improve customer retention strategies.
 
+#Onur Baltaci<br>
+#datascience #datascienceproject #machinelearningproject #dataanalysis #exploratorydataanalysis 
+
 ## 🌐 Live Demo
 👉 https://customer-churn-prediction-vvtwfdjkqzud8xnpvmbb7u.streamlit.app/
 
